@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "invoicecave",
+        "uuid": 12432948,
+        "checksum": "o6dvu"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "production"
+    }
+}
